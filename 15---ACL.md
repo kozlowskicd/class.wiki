@@ -1,0 +1,7 @@
+Access Control Lists (ACL) is a security measure implemented to fine-tune the permissions and restrictions on a more user-by-user basis.  This helps prevent access to databases or services in a system unless that user is specifically allowed to.
+
+When a user is created, they are assigned a role.  Some typical roles would be admin, author, guest, or subscriber.  Depending on the size of the system, there may be dozens or even hundreds of different roles.  Each role is permitted access to specific things, and everything else is locked out.
+
+Once implemented, it become equally important to maintain.  As the population and needs of the system grow and change, it will become necessary to alter the roles in the system.  Special care should be taken to not make exemptions to the existing roles.  The roles should remain rigid, with all rules applying to all users of that role at all times.  Instead, an existing role should be changed if possible, or new roles are made to accommodate the changes.  Over time, regular audits need to be done to trim unused permissions or users as things evolve.
+
+Overall, the most important thing of this is to maintain a highly secure system.  Keeping a tightly ran list of well secured user roles helps ensure that.
