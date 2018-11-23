@@ -7,11 +7,14 @@ I'll take a full HTTP string and break down the separate parts.
 
 The separate parts of this HTTP request are:
 
-`http` - defines the protocol to use
-`www.example.com` - The URL the request is directed to
-`:3000` - defines a port to use, will use a default port if omitted
-`/api/v1/categories` - the local route in the server to call
-`?title=this&text=that` - The query to perform on the route
+`http` - defines the protocol to use.
+`www.example.com` - The URL the request is directed to.
+
+`:3000` - defines a port to use, will use a default port if omitted.
+
+`/api/v1/categories` - the local route in the server to call.
+
+`?title=this&text=that` - The query to perform on the route.
 
 ### REST
 
